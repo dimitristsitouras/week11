@@ -1,6 +1,6 @@
 # Kedro Spaceflights Project - Feature Engineering Extension
 
-## Overview & Changes
+## Overview and Changes
 For this part of the project, I extended the standard Kedro Spaceflights tutorial by creating a separate feature_engineering pipeline, tagged  as fe. In the previous setup, the cleaned data from model_input_table went straight into the training. To organize the workflow better and prepare the data properly before training, I introduced two new processing steps :
 
 1. select_features_node: This node takes model_input_table, removes any rows with missing values and filters the table, so we only keep the flight-related numerical and categorical features we actually plan to use.
